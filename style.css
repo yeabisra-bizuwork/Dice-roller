@@ -1,0 +1,48 @@
+#container {
+  text-align: center;
+}
+
+h2 {
+  font-weight: bolder;
+  font-size: 50px;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+#paragraph {
+  display: inline;
+  font-size: 25px;
+  font-weight: bolder;
+}
+
+#submit {
+  background-color: oklch(57.724% 0.23249 260.016 / 0.995);
+  border: 0;
+  border-radius: 5px;
+  font-size: 20px;
+  color: white;
+  font-weight: bolder;
+}
+
+#submit:hover{
+    background-color: rgba(7, 77, 175, 0.995);
+}
+
+#input {
+  font-weight: bolder;
+  font-size: 20px;
+  border-radius: 5px;
+  margin-left: 10px;
+  margin-right: 10px;
+  width: 150px;
+}
+
+img {
+  width: 80px;
+  height: 80px;
+  margin: 5px;
+}
+#diceResult {
+  font-size: 20px;
+  font-weight: bolder;
+  margin-top: 20px;
+}
